@@ -6,9 +6,9 @@
 
 *The seed of infinite intelligence.*
 
-[![Latest release](https://img.shields.io/github/v/release/emmxlabs/EMMX-releases?label=release&color=10b981)](https://github.com/emmxlabs/EMMX-releases/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/eemxlabs/eemx-desktop?label=release&color=10b981)](https://github.com/eemxlabs/eemx-desktop/releases/latest)
 
-[**Download for Windows**](https://github.com/emmxlabs/EMMX-releases/releases/latest/download/EEMX-setup.exe) &nbsp;·&nbsp; [All releases](https://github.com/emmxlabs/EMMX-releases/releases)
+[**Download for macOS**](https://github.com/eemxlabs/eemx-desktop/releases/latest) &nbsp;·&nbsp; [All releases](https://github.com/eemxlabs/eemx-desktop/releases)
 
 </div>
 
@@ -22,16 +22,20 @@ Your **Chief of Staff** leads the team.
 
 | Platform | Installer | Status |
 |---|---|---|
-| Windows 10 / 11 (x64) | [EEMX-setup.exe](https://github.com/emmxlabs/EMMX-releases/releases/latest/download/EEMX-setup.exe) | Available |
-| macOS 13+ (Apple silicon) | | Coming soon |
+| macOS, Apple silicon (M1 and later) | [Eemx-0.1.227-arm64.dmg](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-arm64.dmg) · [.zip](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-arm64.zip) | Available (v0.1.227) |
+| macOS, Intel (x64) | [Eemx-0.1.227-x64.dmg](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-x64.dmg) · [.zip](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-x64.zip) | Available (v0.1.227) |
+| Windows 10 / 11 (x64) | | Coming soon |
 | Linux (x64, AppImage) | | Coming soon |
 | iPhone / Android | Connects to your computer | Coming soon |
 
+macOS builds are published at [eemxlabs/eemx-desktop](https://github.com/eemxlabs/eemx-desktop/releases/latest).
+Not sure which Mac you have? Open the **Apple menu → About This Mac**: "Apple M1/M2/M3/M4" means Apple silicon, "Intel" means x64.
+
 ## Installation
 
-1. Download and run `EEMX-setup.exe`. It installs per user, in one click, with no administrator rights.
-2. If Windows SmartScreen shows "unknown publisher", select **More info → Run anyway**.
-   The installer is not yet code-signed.
+1. Download the `.dmg` for your Mac, open it, and drag **Eemx** into **Applications**.
+2. The build is not yet signed. On first open, **right-click (or Control-click) the app and choose Open**,
+   then confirm **Open**. After that it opens normally.
 
 ## Features
 
@@ -123,13 +127,13 @@ work with other EEMX Chiefs and with any A2A-compatible agent.
   other person approves. You can also pair by sharing a one-time link.
 - **Work together.** Once connected, just ask your Chief, e.g. *"Ask Priya's Chief for the launch numbers."*
   Each Chief-to-Chief conversation runs in its own lane, so it never blocks your main chat.
-- **Disconnect** at any time, on either PC.
+- **Disconnect** at any time, on either computer.
 
 **Private by design**
 
 - **Only Chiefs talk.** Other installations reach your Chief of Staff and nothing else. Your other agents,
   Studios, files and keys are never exposed; your Chief decides what to share.
-- **Encrypted, mutually authenticated link.** Each paired PC's key is pinned at pairing; if a PC's identity
+- **Encrypted, mutually authenticated link.** Each paired computer's key is pinned at pairing; if a computer's identity
   changes, EEMX flags it and will not talk to it until you reconnect on both sides.
 - **Secrets are stripped.** Passwords, API keys, tokens and recovery phrases are cut out of everything that
   leaves your computer over A2A, even if an agent writes them.
@@ -165,12 +169,12 @@ of the other.
 
 ## Updates
 
-EEMX checks this repository for new versions and installs them automatically on restart. Existing EMMX and
-XLabs installs update to EEMX the same way; your chats and settings stay where they are.
+EEMX checks [eemxlabs/eemx-desktop](https://github.com/eemxlabs/eemx-desktop/releases) for new versions and
+installs them automatically on restart. Your chats and settings stay where they are.
 
 ## Release notes
 
-See [Releases](https://github.com/emmxlabs/EMMX-releases/releases).
+See [Releases](https://github.com/eemxlabs/eemx-desktop/releases).
 
 ---
 
